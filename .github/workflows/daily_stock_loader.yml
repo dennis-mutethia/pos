@@ -2,7 +2,7 @@ name: daily stock loader
 
 on:
   schedule:
-    - cron: '0 0 * * *'  # This runs the job every day at midnight UTC = 3am EAT
+    - cron: '0 21 * * *'  # This runs the job every day at midnight 12am EAT
 
   workflow_dispatch:
 

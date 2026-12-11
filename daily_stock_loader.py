@@ -132,7 +132,7 @@ def load_stock(stock_date):
         db.ensure_connection()
 
         # Ensure the current month's partition exists.
-        db.create_current_month_partition()
+        # db.create_current_month_partition()
 
         with db.conn.cursor() as cursor:
             cursor.execute(
